@@ -201,6 +201,8 @@ Commands: `kernel NAME`, `task NAME`, `food red|blue` (in taste, `food blue` mak
 
 ## Experiments
 
+**[What sets a wave’s speed?](experiments/propagation/README.md)** The propagation study (`exp/propagation`) returns to the original flame and fuel model. Let a flame grow before it shines and its rise time can set the pace. Includes a live view, measurements of directional bias and a noisy, stochastic replication.
+
 Each finished experimental setup is tagged in git (`exp/NAME`) and named in `LESSONS.md`, so it can be brought back exactly (`git checkout exp/NAME`, or `git worktree add ../NAME exp/NAME` to have it alongside). Setups still in use live side by side in the code, sharing `cell.py`.
 - `exp/robot-curriculum`: the robot curriculum (move, approach, graze, then discriminate) on the 24×24 disc, with the six-variable cubic cell and complexification.
 - `exp/paths-flow`: the earlier, slow flow rule for growing paths (canalisation).

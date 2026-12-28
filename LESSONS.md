@@ -220,6 +220,12 @@ The task: the four corner cells and the centre (one cell, or four on an even siz
 - **Purposeful paths come from flow (or demand).** Where something flows from sources to sinks, cells carrying more get better at carrying it, and broad flow narrows to paths (leaf veins, Physarum, Murray's law). The sink is what draws the wiring: wiring by demand, as targets release growth factors that the neurons wired to them depend on. Two routes to a sparse network, as in nature: start dense and prune, or grow up gradients and refine by activity; nervous systems do both, in that order.
 - **One distance map per kind of end, not per end,** scales to many ends, and identical cells can't know which variable belongs to which end.
 
+## Wave speed and coupling (`exp/propagation`)
+
+- [The study](experiments/propagation/README.md) keeps the original fuel and flame dynamics. Delay the light a neighbour sees until the flame has risen. This separates hop time from gain over a finite range without adding state. A hard switch gives a flat speed curve but angular bias of about 42% on the original square grid. A wider Gaussian and a short linear rise give rounder fronts.
+- A fixed emission threshold q is a tuning parameter. Remembering a learned q would add a third state variable. It also affects how soon a second wave can follow. No learning was tested here.
+- In the noisy stochastic replication all 108 trials reached every cell and fell silent. Four slow, low-gain trials re-ignited the centre once without emitting light. On 129² at q₀ = 0.30 the compensated mean stayed between 11.84 and 11.98 cells/s at gains 12, 16 and 24. Short paths on 49² showed larger variation.
+
 ## Wiring drawn by hand (`old_manual_gates/`)
 
 These count as capability experiments too; details in their own `LESSONS.md`.
